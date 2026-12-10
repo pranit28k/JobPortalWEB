@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CareerConnect
 
 Smart Centralized Employment and Recruitment Platform built with **React + Vite**, **Standard (Normal) CSS**, **Lucide React**, and **Supabase** (PostgreSQL, Auth, Storage, Realtime, Edge Functions).
@@ -41,3 +42,7 @@ UPDATE public.profiles SET role = 'admin' WHERE email = 'admin@yourdomain.com';
 Deploy Edge Functions via Supabase CLI:
 - `supabase/functions/resume-analyzer` (supports optional `GEMINI_API_KEY` secret; defaults to rule-based scoring)
 - `supabase/functions/admin-actions` (privileged server-side admin operations)
+=======
+# JobPortalWEB
+see exam of web development 
+>>>>>>> b77ef932e519eeea3759a8ed6a4cd512ccf4a35c
