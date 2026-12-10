@@ -10,9 +10,9 @@ export default function Navbar() {
 
   const navItems = [
     { to: '/', label: 'Home', end: true },
-    { to: '/jobs', label: 'Browse Jobs' },
+    { to: '/jobs', label: 'Find Jobs' },
     { to: '/companies', label: 'Companies' },
-    { to: '/resources', label: 'Career Resources' },
+    { to: '/resources', label: 'Resources' },
     { to: '/about', label: 'About Us' },
     { to: '/contact', label: 'Contact Us' },
   ];
